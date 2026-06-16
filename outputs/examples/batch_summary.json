@@ -1,0 +1,40 @@
+{
+  "input_directory": "samples",
+  "total_files": 2,
+  "successful": 2,
+  "failed": 0,
+  "failed_files": [],
+  "aggregate_stats": {
+    "total_duration_seconds": 975.78,
+    "total_duration_minutes": 16.26,
+    "total_silence_seconds": 26.11,
+    "avg_silence_ratio": 0.0728,
+    "files_with_clipping": 1,
+    "avg_volume_db": -20.95,
+    "total_issues_detected": 2,
+    "files_with_issues": 1
+  },
+  "per_file": [
+    {
+      "file_name": "moonlight-plaza.mp3",
+      "duration_seconds": 854.57,
+      "silence_ratio": 0.0115,
+      "clipping_detected": false,
+      "avg_volume_db": -25.3,
+      "issues_count": 0,
+      "issues": []
+    },
+    {
+      "file_name": "bad_audio.mp3",
+      "duration_seconds": 121.21,
+      "silence_ratio": 0.134,
+      "clipping_detected": true,
+      "avg_volume_db": -16.6,
+      "issues_count": 2,
+      "issues": [
+        "Audio clipping detected in 1 segment(s) (peak: -0.4 dB)",
+        "Low bitrate: 47.2 kbps (recommended minimum: 64.0 kbps)"
+      ]
+    }
+  ]
+}

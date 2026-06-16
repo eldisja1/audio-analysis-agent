@@ -1,0 +1,49 @@
+{
+  "file_name": "moonlight-plaza.mp3",
+  "duration_seconds": 854.57,
+  "metadata": {
+    "file_name": "moonlight-plaza.mp3",
+    "file_path": "/app/samples/moonlight-plaza.mp3",
+    "file_size_bytes": 13673517,
+    "file_size_mb": 13.04,
+    "duration_seconds": 854.57,
+    "bitrate_kbps": 128.0,
+    "codec": "mp3",
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "channel_layout": "mono"
+  },
+  "audio_quality": {
+    "silence_segments": [
+      {
+        "start_seconds": 34.36,
+        "end_seconds": 39.25,
+        "duration_seconds": 4.89,
+        "timestamp_range": "00:34 \u2013 00:39"
+      },
+      {
+        "start_seconds": 675.18,
+        "end_seconds": 678.01,
+        "duration_seconds": 2.83,
+        "timestamp_range": "11:15 \u2013 11:18"
+      },
+      {
+        "start_seconds": 803.14,
+        "end_seconds": 805.29,
+        "duration_seconds": 2.15,
+        "timestamp_range": "13:23 \u2013 13:25"
+      }
+    ],
+    "silence_ratio": 0.0115,
+    "total_silence_seconds": 9.87,
+    "clipping_detected": false,
+    "peak_db": -2.4,
+    "clipping_segments_count": 0,
+    "avg_volume_db": -25.3,
+    "max_volume_db": -2.4,
+    "low_volume_detected": false
+  },
+  "issues": [],
+  "llm_insights": "1. SUMMARY:\n\nThis court deposition recording has good overall technical quality, with low silence ratio, no clipping, and a reasonable dynamic range. However, there are several brief silence segments that could potentially impact the usability of the recording in a legal context.\n\n2. ISSUES:\n\n[INFO] Silence Segments:\n- At 00:34 - 00:39 (4.89s), 11:15 - 11:18 (2.83s), and 13:23 - 13:25 (2.15s), there are short periods of silence detected. These gaps, while brief, could potentially cause confusion or require clarification during the deposition transcript review process.\n\n3. RECOMMENDATIONS:\n\nTo improve the overall quality and usability of this recording, I recommend the following:\n\n- Review the recording and identify the causes of the silence segments, such as speaker pauses, microphone issues, or recording errors. Ensure that the recording equipment and process are optimized to minimize unintended silences.\n- Consider whether the silence segments are necessary or could be edited out, while preserving the integrity of the deposition transcript.\n- Implement quality control measures, such as spot-checking recordings or using automated tools to detect silence and other potential issues, to ensure consistent high-quality recordings for all court depositions.\n\nBy addressing these minor silence issues, the legal team can ensure that this recording and future deposition recordings are fully usable and admissible in the court proceedings.",
+  "llm_actions": "No critical actions required. Audio meets minimum quality standards for court use."
+}

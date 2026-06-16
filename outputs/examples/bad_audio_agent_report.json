@@ -1,0 +1,58 @@
+{
+  "file_name": "bad_audio.mp3",
+  "duration_seconds": 121.21,
+  "metadata": {
+    "file_name": "bad_audio.mp3",
+    "file_path": "/app/samples/bad_audio.mp3",
+    "file_size_bytes": 715068,
+    "file_size_mb": 0.68,
+    "duration_seconds": 121.21,
+    "bitrate_kbps": 47.2,
+    "codec": "mp3",
+    "sample_rate_hz": 16000,
+    "channels": 1,
+    "channel_layout": "mono"
+  },
+  "audio_quality": {
+    "silence_segments": [
+      {
+        "start_seconds": 32.47,
+        "end_seconds": 39.43,
+        "duration_seconds": 6.95,
+        "timestamp_range": "00:32 \u2013 00:39"
+      },
+      {
+        "start_seconds": 39.48,
+        "end_seconds": 43.2,
+        "duration_seconds": 3.72,
+        "timestamp_range": "00:39 \u2013 00:43"
+      },
+      {
+        "start_seconds": 44.83,
+        "end_seconds": 46.83,
+        "duration_seconds": 2.0,
+        "timestamp_range": "00:44 \u2013 00:46"
+      },
+      {
+        "start_seconds": 54.29,
+        "end_seconds": 57.86,
+        "duration_seconds": 3.57,
+        "timestamp_range": "00:54 \u2013 00:57"
+      }
+    ],
+    "silence_ratio": 0.134,
+    "total_silence_seconds": 16.24,
+    "clipping_detected": true,
+    "peak_db": -0.4,
+    "clipping_segments_count": 1,
+    "avg_volume_db": -16.6,
+    "max_volume_db": -0.4,
+    "low_volume_detected": false
+  },
+  "issues": [
+    "Audio clipping detected in 1 segment(s) (peak: -0.4 dB)",
+    "Low bitrate: 47.2 kbps (recommended minimum: 64.0 kbps)"
+  ],
+  "llm_insights": "1. SUMMARY:\nThis low-quality audio recording has several critical issues that severely impact its usability for legal proceedings. The low bitrate, audio clipping, and excessive silence periods make portions of the recording unintelligible and unreliable as evidence.\n\n2. ISSUES:\n\n[CRITICAL] Audio clipping detected:\nAt timestamp 00:00 - 00:32, the audio exhibits clipping with a peak level of -0.4 dB. This indicates the audio was recorded or processed at too high of a volume, causing distortion and loss of fidelity. Clipped audio is unacceptable for use in legal depositions as it can misrepresent what was actually said.\n\n[WARNING] Low bitrate:\nThe audio is encoded at only 47.2 kbps, well below the recommended minimum of 64 kbps for speech recordings. This low bitrate results in audible quality degradation and artifacts, compromising the ability to clearly hear and understand the deposition testimony.\n\n[INFO] Excessive silence:\nThere are multiple prolonged silence periods in the recording, totaling over 16 seconds (13.4% of the 2-minute file). These gaps could indicate technical issues, speaker pauses, or potential missing content. While not as severe as the other problems, the silence segments reduce the continuous flow and context of the deposition audio.\n\n3. RECOMMENDATIONS:\n\nTo remedy the issues with this recording and ensure high-quality, reliable deposition audio:\n\n1. Re-record the deposition using professional audio equipment and procedures to avoid clipping. Ensure the input levels are set properly to capture clear speech without distortion.\n\n2. Encode the new recording at a minimum of 64 kbps, but ideally 128 kbps or higher for optimal speech intelligibility and fidelity.\n\n3. Carefully monitor the recording process to minimize any unnecessary pauses or gaps in the audio. If longer silences are unavoidable, note their context for the legal team.\n\n4. Consider using a remote/virtual deposition service that provides high-quality, reliable audio capture and processing to avoid these types of technical issues.\n\nFollowing these steps will result in a deposition recording suitable for use as legal evidence.",
+  "llm_actions": "Here is a prioritized action plan based on the provided audio analysis:\n\n1. [CRITICAL] Remedy audio clipping:\n   - Use a digital audio editor (e.g. Audacity) to apply dynamic range compression or a limiter to reduce the peak levels below 0 dB.\n   - Adjust the compressor/limiter attack and release times to minimize audible distortion.\n   - Verify that the clipped segments are no longer distorted after processing.\n\n2. [WARNING] Increase audio bitrate:\n   - Re-encode the audio file at a minimum bitrate of 64.0 kbps using a high-quality codec (e.g. AAC, Opus).\n   - Confirm the new bitrate meets the recommended minimum to ensure adequate audio fidelity.\n\n3. [INFO] Reduce silence ratio:\n   - Evaluate the recordings to identify and trim any unnecessary silent periods.\n   - Use a noise gate or voice activation detection in the recording software to automatically remove low-level background noise.\n   - Ensure the final recording has a silence ratio below 10% to improve clarity and flow.\n\n4. [INFO] Capture higher sample rate:\n   - For future recordings, configure the recording device to use a sample rate of at least 44.1 kHz (preferably 48 kHz or higher).\n   - Higher sample rates will preserve more high-frequency details and improve overall audio quality.\n\n5. [INFO] Optimize recording environment:\n   - Identify and mitigate any sources of background noise (e.g. HVAC, electronics, traffic) in the recording location.\n   - Use acoustic treatment (e.g. soundproofing, absorption panels) to reduce echo and reverberation.\n   - Ensure the speakers are positioned and oriented properly to capture clear, direct audio."
+}

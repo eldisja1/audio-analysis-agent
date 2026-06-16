@@ -1,0 +1,49 @@
+{
+  "file_name": "moonlight-plaza.mp3",
+  "duration_seconds": 854.57,
+  "metadata": {
+    "file_name": "moonlight-plaza.mp3",
+    "file_path": "/app/samples/moonlight-plaza.mp3",
+    "file_size_bytes": 13673517,
+    "file_size_mb": 13.04,
+    "duration_seconds": 854.57,
+    "bitrate_kbps": 128.0,
+    "codec": "mp3",
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "channel_layout": "mono"
+  },
+  "audio_quality": {
+    "silence_segments": [
+      {
+        "start_seconds": 34.36,
+        "end_seconds": 39.25,
+        "duration_seconds": 4.89,
+        "timestamp_range": "00:34 \u2013 00:39"
+      },
+      {
+        "start_seconds": 675.18,
+        "end_seconds": 678.01,
+        "duration_seconds": 2.83,
+        "timestamp_range": "11:15 \u2013 11:18"
+      },
+      {
+        "start_seconds": 803.14,
+        "end_seconds": 805.29,
+        "duration_seconds": 2.15,
+        "timestamp_range": "13:23 \u2013 13:25"
+      }
+    ],
+    "silence_ratio": 0.0115,
+    "total_silence_seconds": 9.87,
+    "clipping_detected": false,
+    "peak_db": -2.4,
+    "clipping_segments_count": 0,
+    "avg_volume_db": -25.3,
+    "max_volume_db": -2.4,
+    "low_volume_detected": false
+  },
+  "issues": [],
+  "llm_insights": "1. SUMMARY:\n\nThe deposition recording \"moonlight-plaza.mp3\" is of generally good quality and suitable for legal proceedings. It has a low silence ratio of 1.1% and no clipping detected. However, there are a few short periods of silence that could potentially impact transcript accuracy and should be addressed.\n\n2. ISSUES:\n\n[WARNING] Silence Segments:\n- At 00:34 - 00:39 (4.89s), 11:15 - 11:18 (2.83s), and 13:23 - 13:25 (2.15s), the recording contains brief periods of silence. This could cause gaps or inaccuracies in the transcript, potentially impacting the legal record.\n\n3. RECOMMENDATIONS:\n\nTo address the silence segments:\n- Review the recording and transcript to ensure all relevant testimony is captured accurately.\n- Consider re-recording the deposition if significant portions are inaudible or missing.\n- Instruct speakers to avoid long pauses and speak clearly throughout the proceedings.\n- Use an audio forensics tool to automatically detect and flag silence for review.\n\nOverall, with some minor remediation of the silence issues, this recording should be suitable for legal use with a high degree of confidence in the transcript accuracy.",
+  "llm_actions": "No critical actions required. Audio meets minimum quality standards for court use."
+}

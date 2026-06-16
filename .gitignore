@@ -1,0 +1,19 @@
+# Environment
+.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Outputs 
+outputs/*
+!outputs/examples/
+!outputs/examples/**
+!outputs/.gitkeep
+
+# Test outputs 
+outputs/test_outputs/
+
+# Docker
+*.log

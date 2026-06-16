@@ -1,0 +1,58 @@
+{
+  "file_name": "bad_audio.mp3",
+  "duration_seconds": 121.21,
+  "metadata": {
+    "file_name": "bad_audio.mp3",
+    "file_path": "/app/samples/bad_audio.mp3",
+    "file_size_bytes": 715068,
+    "file_size_mb": 0.68,
+    "duration_seconds": 121.21,
+    "bitrate_kbps": 47.2,
+    "codec": "mp3",
+    "sample_rate_hz": 16000,
+    "channels": 1,
+    "channel_layout": "mono"
+  },
+  "audio_quality": {
+    "silence_segments": [
+      {
+        "start_seconds": 32.47,
+        "end_seconds": 39.43,
+        "duration_seconds": 6.95,
+        "timestamp_range": "00:32 \u2013 00:39"
+      },
+      {
+        "start_seconds": 39.48,
+        "end_seconds": 43.2,
+        "duration_seconds": 3.72,
+        "timestamp_range": "00:39 \u2013 00:43"
+      },
+      {
+        "start_seconds": 44.83,
+        "end_seconds": 46.83,
+        "duration_seconds": 2.0,
+        "timestamp_range": "00:44 \u2013 00:46"
+      },
+      {
+        "start_seconds": 54.29,
+        "end_seconds": 57.86,
+        "duration_seconds": 3.57,
+        "timestamp_range": "00:54 \u2013 00:57"
+      }
+    ],
+    "silence_ratio": 0.134,
+    "total_silence_seconds": 16.24,
+    "clipping_detected": true,
+    "peak_db": -0.4,
+    "clipping_segments_count": 1,
+    "avg_volume_db": -16.6,
+    "max_volume_db": -0.4,
+    "low_volume_detected": false
+  },
+  "issues": [
+    "Audio clipping detected in 1 segment(s) (peak: -0.4 dB)",
+    "Low bitrate: 47.2 kbps (recommended minimum: 64.0 kbps)"
+  ],
+  "llm_insights": "1. SUMMARY:\n\nThis recording has several significant audio quality issues that will hinder its usability for legal proceedings. The low bitrate, audio clipping, and excessive silence segments all negatively impact the clarity and intelligibility of the deposition audio.\n\n2. ISSUES:\n\n[CRITICAL] Audio clipping detected: Audio clipping was observed, with a peak level of -0.4 dB. This severe distortion can make key testimony unintelligible and compromise the legal admissibility of the recording.\n\n[WARNING] Low bitrate: The audio is encoded at a very low 47.2 kbps bitrate, well below the recommended 64 kbps minimum for clear speech reproduction. This will result in degraded audio quality and potential loss of important details.\n\n[INFO] Excessive silence: There are multiple silence segments totaling 16.24 seconds (13.4% of the recording). While not critical, this much silence could disrupt the flow of the deposition and make it harder to follow.\n\n3. RECOMMENDATIONS:\n\nTo address the issues:\n\n1. Re-record the deposition using higher-quality audio equipment and settings to avoid clipping. Ensure peak levels do not exceed 0 dB.\n\n2. Transcode the audio to a minimum 64 kbps bitrate to improve overall fidelity and intelligibility. A 128 kbps or higher bitrate would be ideal.\n\n3. Edit the recording to remove or minimize unnecessary silence segments, keeping pauses and gaps to a reasonable length.\n\nThese steps will significantly improve the legal usability of the deposition audio recording.",
+  "llm_actions": "Based on the provided audio analysis report, here is a prioritized action plan:\n\n1. [CRITICAL] Address the audio clipping issue:\n   - Timestamp: 00:00 - 00:45\n   - Cause: The audio signal is exceeding the maximum recording level, resulting in clipping distortion.\n   - Remediation: Use a digital audio editor like Adobe Audition or Audacity to apply a brickwall limiter with a threshold of -0.5 dB to prevent any future clipping.\n\n2. [WARNING] Increase the audio bitrate:\n   - Current bitrate: 47.2 kbps\n   - Recommended minimum: 64.0 kbps\n   - Remediation: Re-record the deposition using a higher audio bitrate setting, ideally 128 kbps or higher, to improve overall audio quality and intelligibility.\n\n3. [INFO] Reduce the amount of silence in the recording:\n   - Silence ratio: 13.4%\n   - Remediation: Use an audio editing tool to identify and remove any unnecessary silences or pauses in the recording, keeping the dialogue concise and fluid.\n\n4. [INFO] Verify the microphone placement and speaker volume:\n   - The low bitrate and presence of clipping may indicate the speakers were not positioned optimally or were speaking too loudly.\n   - Remediation: Ensure the microphone is placed at an appropriate distance from the speakers and the volume levels are adjusted to avoid both clipping and excessively low bitrates.\n\n5. [INFO] Consider re-recording the deposition audio:\n   - If the previous remediation steps do not sufficiently improve the audio quality, it may be necessary to re-record the entire deposition to ensure high-quality audio for the legal proceedings.\n   - Remediation: Schedule a new deposition session with the parties involved, paying close attention to the audio setup and recording parameters to capture a clean, high-quality audio file."
+}
